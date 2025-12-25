@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro CV Builder | GitHub Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+</head>
+<body>
+
+    <div class="app-container">
+        <aside class="editor-panel">
+            <div class="editor-header">
+                <h1>CV Builder</h1>
+                <p>Real-time PDF Generator</p>
+            </div>
+
+            <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" id="in-name" placeholder="John Doe" value="John Doe">
+            </div>
+
+            <div class="input-group">
+                <label>Job Title</label>
+                <input type="text" id="in-title" placeholder="UX Designer" value="Software Engineer">
+            </div>
+
+            <div class="input-group">
+                <label>Contact Info</label>
+                <input type="text" id="in-contact" placeholder="Email | Phone | Location" value="john.doe@email.com | +1 234 567 890 | San Francisco">
+            </div>
+
+            <div class="input-group">
+                <label>Summary</label>
+                <textarea id="in-summary" rows="4">Highly motivated engineer with expertise in building scalable web applications and cloud architecture.</textarea>
+            </div>
+
+            <div class="input-group">
+                <label>Experience (HTML allowed)</label>
+                <textarea id="in-exp" rows="8"><b>Senior Developer @ Tech Corp</b> (2021 - Present)
+• Led development of a microservices architecture.
+• Mentored 4 junior developers.
+
+<b>Junior Developer @ Startup Inc</b> (2019 - 2021)
+• Built responsive UI components using React.</textarea>
+            </div>
+
+            <button onclick="downloadPDF()" class="download-btn">Download PDF</button>
+        </aside>
+
+        <main class="preview-panel">
+            <div id="cv-page" class="cv-page">
+                <header>
+                    <h1 id="out-name">John Doe</h1>
+                    <h2 id="out-title">Software Engineer</h2>
+                    <p id="out-contact">john.doe@email.com | +1 234 567 890 | San Francisco</p>
+                </header>
+
+                <section>
+                    <h3 class="section-title">Professional Summary</h3>
+                    <p id="out-summary">Highly motivated engineer with expertise in building scalable web applications and cloud architecture.</p>
+                </section>
+
+                <section>
+                    <h3 class="section-title">Work Experience</h3>
+                    <div id="out-exp">
+                        </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
